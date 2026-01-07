@@ -1,24 +1,28 @@
-import logo from './logo.svg';
+
 import './App.css';
+import LabelBottomNavigation from './Label';
+import BasicButtons from './UI/BasicButtons';
+import ColorButtons from './UI/BasicButtons2';
+import CheckboxLabels from './UI/Checkbox';
+import BasicSwitches from './UI/Switch';
+import ImageAvatars from './UI/Avatar';
+import BasicMenu from './UI/Menu';
+import ButtonAppBar from './UI/ButtonAppBar';
+import DataTable from './UI/DataTable';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <container>
+    <BasicButtons/>
+    <ColorButtons/>
+    <CheckboxLabels/>
+    <BasicSwitches/>
+    <ImageAvatars/>
+    <BasicMenu/>
+    <ButtonAppBar/>
+    <DataTable/>
+    <LabelBottomNavigation/>
+    </container> 
   );
 }
 
